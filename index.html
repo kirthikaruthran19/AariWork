@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aari work</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--font-->
+    <link href="https://fonts.googleapis.com/css2?family=Solway:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Solway', serif;
+        }
+
+        .tele {
+            color: #6f42c1;
+            font-size: 25px;
+
+        }
+
+        .home {
+            color: white;
+            font-size: 16px;
+            background-color: #6B07AF;
+            margin-top: 60PX;
+            padding: 30px;
+        }
+
+        .home1 {
+            color: white;
+            font-size: 20px;
+
+        }
+
+        .home1::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0%;
+            height: 2px;
+            transition: 0.4s;
+            text-decoration: underline;
+        }
+
+        .home2 {
+            color: #6B07AF;
+            border-radius: 2px solid white;
+            background-color: white;
+            border-radius: 25px;
+            font-weight: 600;
+            margin-left: 50px;
+        }
+
+        .link2 {
+            text-decoration: none;
+            color: #6B07AF;
+            border-radius: 2px solid white;
+            background-color: white;
+            border-radius: 25px;
+            padding-left: 10px;
+            padding-right: 10px;
+            font-size: 20px;       
+                  
+        }
+
+        /* Nav Links */
+        .home1 {
+            color: white;
+            font-weight: 600;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        /* Hover White Color */
+        .home1:hover {
+            color: #ffffff;
+        }
+
+        /* Underline Animation */
+        .home1::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0%;
+            height: 2px;
+            background: white;
+            transition: 0.4s;
+        }
+
+        /* Hover Underline */
+        .home1:hover::after {
+            width: 100%;
+        }
+
+        /* Active Menu Underline */
+        .home1.active {
+            color: #fff;
+
+        }
+
+        .home1.active::after {
+            width: 100%;
+        }
+
+        /* 5 image section */
+        .col-lg-2-4 {
+            width: 20%;
+        }
+
+        /* Image Card */
+        .gallery-card {
+            overflow: hidden;
+            border-radius: 20px;
+        }
+
+        .gallery-card img {
+            width: 320px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: 0.5s;
+        }
+
+        /* Hover Effect */
+        .gallery-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Tablet */
+        @media (max-width: 992px) {
+            .col-lg-2-4 {
+                width: 33.33%;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 576px) {
+            .col-lg-2-4 {
+                width: 100%;
+            }
+        }
+
+        /*section3*/
+        
+        .img-box {
+            position: relative;
+            height: 400px;
+        }
+
+        .img1 {
+            position: relative;
+            top: 50px;
+            left: 100px;
+            width: 40%;
+            border-radius: 10px;
+            border: 8px solid #6B07AF;
+            height: 300px;
+            margin-top: 50px;
+        }
+
+        .img2 {
+            position: absolute;
+            bottom: 0;
+            top: 200px;
+            right: 140px;
+            bottom: 20px;
+            width: 35%;
+            border-radius: 10px;
+            border: 8px solid #6B07AF;
+        }
+        /* Mobile */
+        @media (max-width: 576px) {
+            .col-md-6 {
+                width: 100%;
+                }
+        }
+
+        .button {
+            background-color: rgb(237, 230, 230);
+            border-radius: 30px;
+            color: #6B07AF;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /*section card parts*/
+        .section-title {
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card-custom {
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .card-custom:hover {
+            transform: translateY(-10px);
+        }
+
+        .icon-circle {
+            width: 90px;
+            height: 90px;
+            border: 2px solid purple;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px auto;
+            font-size: 40px;
+            color: purple;
+        }
+
+        .card-dark .icon-circle {
+            border-color: #6a0dad;
+            color: #6a0dad;
+        }
+
+        /* Footer section*/
+
+        .section {
+            padding: 60px 0;
+        }
+
+        .title {
+            font-size: 40px;
+            font-weight: 500;
+        }
+
+        .join-btn {
+            background: #6B07AF;
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 8px;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .join-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        .foot {
+            justify-content: space-betweenw;
+        }
+
+        .footer {
+            background: #6B07AF;
+            color: #fff;
+            padding: 60px 0;
+            margin-inline-start: 70px;
+            margin-inline-end: 70px;
+        }
+
+        .info {
+            padding: 50px;
+        }
+
+        .footer h4 {
+            margin-bottom: 20px;
+        }
+
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .footer a:hover {
+            padding-left: 5px;
+        }
+
+        /* Logo */
+        .footer-logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .footer-text {
+            margin-top: 15px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="container top-bar my-3">
+        <div class="row align-items-center">
+
+            <div class="col-md-4">
+                <div class="logo"><img src="./Assest/Images/Home-Images/logo.png" height="150px"></div>
+            </div>
+
+            <div class="col-md-4 text-center ps-2 tele">
+                <i class="bi bi-telephone"></i> 9562486513
+            </div>
+
+            <div class="col-md-4 text-end ps-1 tele">
+                <i class="bi bi-envelope"></i> lotusaariwork@gmail.com
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container home">
+        <nav class="navbar navbar-expand-lg custom-navbar">
+
+            <div class="container-fluid">
+
+                <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center" id="nav">
+                    <ul class="navbar-nav gap-5 ">
+
+                        <li class="nav-item"><a class="nav-link home1" href="./index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./ourwork.html">Our Work</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./student.html">Our Student Work</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./contactus.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./course.html">Course Details</a></li>
+
+                    </ul>
+
+                    <!-- Login Button -->
+                    <div class="login-register-btn ms-lg-4 home2">
+                        <a href="./login.html" class="login-link link2">Login</a>
+                        <span class="divider">/</span>
+                        <a href="./register.html" class="register-link link2">Register</a>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+        </nav>
+    </div>
+
+    <!-- Gallery -->
+
+    <div class="container py-5">
+        <div class="row g-4">
+
+            <div class="col-lg-2-4 col-md-4 col-6">
+                <div class="gallery-card">
+                    <img src="./Assest/Images/Home-Images/aari1.jpeg" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-lg-2-4 col-md-4 col-6">
+                <div class="gallery-card">
+                    <img src="./Assest/Images/Home-Images/aari2.jpg" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-lg-2-4 col-md-4 col-6">
+                <div class="gallery-card">
+                    <img src="./Assest/Images/Home-Images/aari3.jpeg" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-lg-2-4 col-md-4 col-6">
+                <div class="gallery-card">
+                    <img src="./Assest/Images/Home-Images/aari4-1.jpg" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-lg-2-4 col-md-4 col-6">
+                <div class="gallery-card">
+                    <img src="./Assest/Images/Home-Images/aari6.jpg" class="img-fluid">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--Section 3-->
+    <div class=" py-5 lotus">
+        <div class="container mx-7">
+            <div class="row align-items-center">
+                <!-- Left Content -->
+                <div class="col-md-6">
+                    <h1 class="fw-bold">Welcome To Lotus Aari Work</h1>
+                    <p>
+                        Welcome to Lotus Aari Work,a leading company in the field of Aari work with over 5 years os
+                        experience.
+                        Our company is dedicated to providing professional aari embroidery training to students all over
+                        the world.
+                        we have had the privilege of training over 500 students i our time,and we are proud to offer our
+                        courses
+                        in two languages(Tamil&English)to make them accessible to a wider auidence.
+                    </p>
+                </div>
+                <!-- Right Images -->
+                <div class="col-md-6 ">
+                    <div class="img-box fluid">
+                        <img src="./Assest/Images/Home-Images/aari7.jpeg" class="img-fluid img1">
+                        <img src="./Assest/Images/Home-Images/aari8.jpeg" class="img-fluid img2">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <section class="py-5 mt-3 class1">
+        <div class="container">
+            <div class="row align-items-end">
+                <!-- left Images -->
+                <div class="col-md-6 ">
+                    <div class="img-box fluid">
+                        <img src="./Assest/Images/Home-Images/aari9.jpeg" class="img-fluid img1">
+                        <img src="./Assest/Images/Home-Images/aari10.jpeg" class="img-fluid img2">
+                    </div>
+                </div>
+
+                <!-- right Content -->
+                <div class="col-md-6">
+                    <h1 class="fw-bold">We provide the Following classes:</h1>
+                    <ul>
+                        <li>Aari Embroidery Class</li>
+                        <li>Aari Traacing Workshop</li>
+                        <li>Saree Pre Platting class</li>
+                        <li>Fabric painting Class</li>
+                    </ul>
+                    <button class="btn btn-light button ">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--card section-->
+    <section class="py-5 text-start mt-5">
+        <div class="container">
+            <h1 class="section-title">Why Choose Lotus Aari Work</h1>
+            <p class="section-subtitle mt-3">
+                As we continue our journey, we invite you to be a part of Aari Work's story.
+                Together, let's stitch a vibrant future!
+            </p>
+
+            <div class="row mt-5">
+
+                <div class="col-md-4 mb-4">
+                    <div class="card-custom">
+                        <h3>Passionate Educators</h3>
+                        <div><img src="./Assest/Images/Home-Images/needle1.png" height="200px"></div>
+                        <p>
+                            Our team of educators is not only highly qualified but also deeply
+                            passionate about the subjects they teach.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card-custom">
+                        <h3>Best Teaching</h3>
+                        <div> <img src="./Assest/Images/Home-Images/needle2.png" height="200px"></div>
+                        <p>
+                            Our teaching philosophy extends beyond academic excellence.
+                            We are committed to nurturing well-rounded individuals by emphasizing character development.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card-custom ">
+                        <h3>Special Offers</h3>
+                        <div><img src="./Assest/Images/Home-Images/needle3.png" height="200px"></div>
+                        <p>
+                            We stand by our commitment to providing the best prices. Special Offers
+                            as a token of our appreciation for choosing Aari academy.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer section -->
+    <div class="container section">
+        <div class="row align-items-center">
+
+            <div class="col-md-8">
+                <h2 class="title">Are you looking for a best aari class?</h2>
+            </div>
+
+            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                <button class="join-btn">Join Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+
+    <footer class="footer-section mx-4 footer">
+        <div class="container">
+            <div class="row foot">
+
+                <!-- Left -->
+                <div class="col-md-4">
+                    <div class="footer-logo"><img src="./Assest/Images/Home-Images/logo2.png" alt=""></div>
+                    <p class="footer-text">
+                        Start learning Aari embroidery with us now! Dive into the world of intricate stitches,
+                        patterns, and designs from the comfort of your own home. Join our online class and unleash
+                        your creativity with beads, sequins, and specialized techniques.
+                    </p>
+                </div>
+
+                <!-- Middle -->
+                <div class="col-md-4  info">
+                    <h2>More info</h2>
+                    <a href="./index.html">Home</a>
+                    <a href="./ourwork.html">Our Work</a>
+                    <a href="./student.html">Our Students Work</a>
+                    <a href="./about.html">About</a>
+                    <a href="./contactus.html">Contact Us</a>
+                    <a href="./course.html">Courses Details</a>
+                </div>
+
+                <!-- Right -->
+                <div class="col-md-4 mt-5">
+                    <h2>Contact Us</h2>
+                    <p><i class="bi bi-telephone"></i> 9562486513</p>
+                    <p><i class="bi bi-envelope"></i> lotusaariwork@gmail.com</p>
+                </div>
+
+            </div>
+        </div>
+
+    </footer>
+    <!-- Bootstrap JS bundle-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

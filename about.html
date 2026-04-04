@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--font-->
+    <link href="https://fonts.googleapis.com/css2?family=Solway:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+         body {
+            font-family: 'Solway', serif;
+        }
+        .tele {
+            color: #6f42c1;
+            font-size: 25px;
+
+        }
+
+        .home {
+            color: white;
+            font-size: 16px;
+            background-color: #6B07AF;
+            margin-top: 60PX;
+            padding: 30px;
+        }
+
+        .home1 {
+            color: white;
+            font-size: 20px;
+
+        }
+
+        .home1::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0%;
+            height: 2px;
+            transition: 0.4s;
+            text-decoration: underline;
+        }
+
+        .home2 {
+            color: #6B07AF;
+            border-radius: 2px solid white;
+            background-color: white;
+            border-radius: 25px;
+            
+        }
+        .link2 {
+            text-decoration: none;
+            color: #6B07AF;
+            border-radius: 2px solid white;
+            background-color: white;
+            border-radius: 25px;
+            padding-left: 10px;
+            padding-right: 10px;
+            font-size: 20px;       
+                  
+        }
+        /* Nav Links */
+        .home1 {
+            color:white;
+            font-weight: 600;           
+            position: relative;
+            transition: 0.3s;
+        }
+
+        /* Hover White Color */
+        .home1:hover {
+            color: #ffffff;
+        }
+
+        /* Underline Animation */
+        .home1::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0%;
+            height: 2px;
+            background: white;
+            transition: 0.4s;
+        }
+
+        /* Hover Underline */
+        .home1:hover::after {
+            width: 100%;
+        }
+
+        /* Active Menu Underline */
+        .home1.active {
+            color: #fff;
+
+        }
+
+        .home1.active::after {
+            width: 100%;
+        }
+        /* image section*/
+        .gallery {
+            align-items: center;
+            column-gap: 20px;
+            justify-content: space-between;
+            margin: 20px;
+        }
+
+        .image1 {
+            border-radius: 20px;
+            height: 600px;
+            object-fit: cover;
+            width: 100%;
+            transition: 0.4s;
+            align-items: center;
+        }
+
+        .image1:hover {
+            transform: scale(1.05);
+        }
+
+        /*vision mision section*/
+        .vision {
+            color: black;
+            font-size: 50px;
+        }
+
+        .vision1 {
+            border: 2px solid #6B07AF;
+            font-size: 25px;
+            text-align: justify;
+            padding: 40px;
+            margin: 45px;
+        }
+
+        /* join  Section */
+        .section {
+            padding: 60px 0;
+        }
+
+        .title {
+            font-size: 45px;
+            font-weight: 500;
+        }
+
+        .join-btn {
+            background: #6B07AF;
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 8px;
+            border: none;
+            transition: 0.3s;
+            font-size: 30px;
+        }
+
+        .join-btn:hover {
+            transform: scale(1.05);
+            color: white;
+            background: #6B07AF;
+        }
+
+        /* Footer */
+        .foot {
+            justify-content: space-betweenw;
+        }
+
+        .footer {
+            background: #6B07AF;
+            color: #fff;
+            padding: 60px 0;
+            margin-inline-start: 70px;
+            margin-inline-end: 70px;
+        }
+
+        .info {
+            padding: 50px;
+        }
+
+        .footer h4 {
+            margin-bottom: 20px;
+        }
+
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .footer a:hover {
+            padding-left: 5px;
+        }
+
+        /* Logo */
+        .footer-logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .footer-text {
+            margin-top: 15px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="container top-bar my-3">
+        <div class="row align-items-center">
+
+            <div class="col-md-4">
+                <div class="logo"><img src="./Assest/Images/Home-Images/logo.png" height="150px"></div>
+            </div>
+
+            <div class="col-md-4 text-center ps-2 tele">
+                <i class="bi bi-telephone"></i> 9562486513
+            </div>
+
+            <div class="col-md-4 text-end ps-1 tele">
+                <i class="bi bi-envelope"></i> lotusaariwork@gmail.com
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container home">
+        <nav class="navbar navbar-expand-lg custom-navbar">
+
+            <div class="container-fluid">
+
+                <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center" id="nav">
+                    <ul class="navbar-nav gap-5 ">
+
+                        <li class="nav-item"><a class="nav-link home1" href="./index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./ourwork.html">Our Work</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./student.html">Our Student Work</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./contactus.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link  home1" href="./course.html">Course Details</a></li>
+
+                    </ul>
+
+                    <!-- Login Button -->
+                    <div class="login-register-btn ms-lg-4 home2">
+                        <a href="./login.html" class="login-link link2">Login</a>
+                        <span class="divider">/</span>
+                        <a href="./register.html" class="register-link link2">Register</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+    </div>
+
+    <section class="vision-mission-section py-5">
+        <div class="container">
+
+            <!-- Section Title -->
+            <div class="text-center mb-5">
+                <h2 class="section-title vision">Our Vision </h2>
+                <p class="section-subtitle vision1">To be the foremost global hub for Aari embroidery excellence,
+                    inspiring a community of artisans and enthusiats dedicated to preserving,
+                    innovating and celebrating the rich heritage of this traditional craft.
+                    Envisioning a world where the timeless artistry of Aari embroidery thrives,
+                    enriching cultures, fostering creativity, and empowering individuals to connect.
+                </p>
+            </div>
+
+            <div class="text-center mb-5">
+                <h2 class="section-title vision">Our Mision </h2>
+                <p class="section-subtitle vision1">Provide a comprehensive and experiential learning platform,
+                    empowering individuals to master the art of Aari embroidery with a focus on precision,
+                    creativity, and innovation. Cultivate an environment where students develop not only
+                    technical expertise but also a deep appreciation for the aesthetic and cultural aspects of
+                    Aari embroidery.
+                </p>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- Footer section -->
+    <div class="container section">
+        <div class="row align-items-center">
+
+            <div class="col-md-8">
+                <h2 class="title text-center">Are you looking for a best aari class?</h2>
+            </div>
+
+            <div class="col-md-4 text-md-center mt-3 ">
+                <a href="./contactus.html" class="btn join-btn">Join Now</a>
+                
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section mx-4 footer">
+        <div class="container">
+            <div class="row foot">
+
+                <!-- Left -->
+                <div class="col-md-4">
+                    <div class="footer-logo"><img src="./Assest/Images/Home-Images/logo2.png" alt=""></div>
+                    <p class="footer-text">
+                        Start learning Aari embroidery with us now! Dive into the world of intricate stitches,
+                        patterns, and designs from the comfort of your own home. Join our online class and unleash
+                        your creativity with beads, sequins, and specialized techniques.
+                    </p>
+                </div>
+
+                <!-- Middle -->
+                <div class="col-md-4  info">
+                    <h2>More info</h2>
+                    <a href="./index.html">Home</a>
+                    <a href="./ourwork.html">Our Work</a>
+                    <a href="./student.html">Our Students Work</a>
+                    <a href="./about.html">About</a>
+                    <a href="./contactus.html">Contact Us</a>
+                    <a href="./course.html">Courses Details</a>
+                </div>
+
+                <!-- Right -->
+                <div class="col-md-4 mt-5">
+                    <h2>Contact Us</h2>
+                    <p><i class="bi bi-telephone"></i> 9562486513</p>
+                    <p><i class="bi bi-envelope"></i> lotusaariwork@gmail.com</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS bundle-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
